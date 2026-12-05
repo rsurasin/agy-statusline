@@ -1,0 +1,6 @@
+# For when we build the binary and forget to run `make clean`
+agy-statusline
+
+# Tests
+cover.out
+cover.html
