@@ -193,6 +193,14 @@ func buildLine1(in *StatusInput) string {
 		s = append(s, cm)
 	}
 
+	cwd := in.Workspace.CurrentDir
+	if cwd == "" {
+		cwd = in.CWD
+	}
+	if g := gitSegment(cwd); g != "" {
+		s = append(s, g)
+	}
+
 	return strings.Join(s, sep)
 }
 
