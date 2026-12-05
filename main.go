@@ -206,6 +206,8 @@ func buildLine2(in *StatusInput) string {
 		s = append(s, contextSegment(in.Context))
 	}
 
+	s = append(s, quotaSegments(in.Quota)...)
+
 	if cs := costSegment(in.Cost); cs != "" {
 		s = append(s, cs)
 	}
